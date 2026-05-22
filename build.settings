@@ -1,0 +1,16 @@
+settings =
+{
+  orientation =
+  {
+    default = "landscapeRight",
+    supported = { "landscapeRight", "landscapeLeft" }
+  },
+  android =
+  {
+    usesPermissions =
+    {
+      "android.permission.INTERNET"
+    }
+  }
+}
+
